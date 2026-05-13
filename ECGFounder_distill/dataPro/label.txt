@@ -1,0 +1,22 @@
+5class"{'CD':498,'HYP':263,'MI':553,'NORM':964,'STTC':523}
+
+rythm:
+['AFIB' 'AFLT' 'BIGU' 'PACE' 'PSVT' 'SARRH' 'SBRAD' 'SR' 'STACH' 'SVARR', 'SVTAC' 'TRIGU']
+{'AFIB': 152, 'AFLT': 7, 'BIGU': 8, 'PACE': 29, 'PSVT': 2, 'SARRH': 77, 'SBRAD': 64, 'SR': 1678, 'STACH': 82, 'SVARR': 14, 'SVTAC': 3, 'TRIGU': 2}
+
+form:
+['ABQRS' 'DIG' 'HVOLT' 'INVT' 'LNGQT' 'LOWT' 'LPR' 'LVOLT' 'NDT' 'NST_', 'NT_' 'PAC' 'PRC(S)' 'PVC' 'QWAVE' 'STD_' 'STE_' 'TAB_' 'VCLVH']
+{'ABQRS': 322, 'DIG': 18, 'HVOLT': 6, 'INVT': 29, 'LNGQT': 11, 'LOWT': 44, 'LPR': 34, 'LVOLT': 18, 'NDT': 183, 'NST_': 77, 'NT_': 42, 'PAC': 40, 'PRC(S)': 1, 'PVC': 115, 'QWAVE': 55, 'STD_': 101, 'STE_': 3, 'TAB_': 3, 'VCLVH': 87}
+
+diagnostic:
+['1AVB', '2AVB', '3AVB', 'ALMI', 'AMI', 'ANEUR','ASMI' ,'CLBBB' ,'CRBBB', 'DIG', 'EL', 'ILBBB', 'ILMI', 'IMI', 'INJAL' ,'INJAS' ,'INJIL', 'INJIN', 'INJLA' ,'IPLMI', 'IPMI' ,'IRBBB' ,'ISCAL', 'ISCAN' ,'ISCAS', 'ISCIL', 'ISCIN', 'ISCLA' ,'ISC_', 'IVCD' ,'LAFB', 'LAO/LAE', 'LMI' ,'LNGQT' ,'LPFB', 'LVH', 'NDT', 'NORM' ,'NST_', 'PMI' ,'RAO/RAE', 'RVH', 'SEHYP' ,'WPW']
+{'1AVB': 80, '2AVB': 1, '3AVB': 2, 'ALMI': 29, 'AMI': 35, 'ANEUR': 10, 'ASMI': 236, 'CLBBB': 54, 'CRBBB': 54, 'DIG': 18, 'EL': 9, 'ILBBB': 8, 'ILMI': 48, 'IMI': 268, 'INJAL': 14, 'INJAS': 22, 'INJIL': 2, 'INJIN': 2, 'INJLA': 2, 'IPLMI': 5, 'IPMI': 3, 'IRBBB': 112, 'ISCAL': 66, 'ISCAN': 4, 'ISCAS': 17, 'ISCIL': 18, 'ISCIN': 22, 'ISCLA': 14, 'ISC_': 128, 'IVCD': 79, 'LAFB': 163, 'LAO/LAE': 42, 'LMI': 20, 'LNGQT': 11, 'LPFB': 18, 'LVH': 214, 'NDT': 183, 'NORM': 964, 'NST_': 77, 'PMI': 2, 'RAO/RAE': 10, 'RVH': 12, 'SEHYP': 3, 'WPW': 8}
+
+all:
+['1AVB','2AVB', '3AVB', 'ABQRS', 'AFIB', 'AFLT', 'ALMI', 'AMI', 'ANEUR', 'ASMI', 'BIGU', 'CLBBB', 'CRBBB', 'DIG', 'EL', 'HVOLT', 'ILBBB', 'ILMI', 'IMI', 'INJAL', 'INJAS', 'INJIL', 'INJIN', 'INJLA' ,'INVT', 'IPLMI', 'IPMI', 'IRBBB', 'ISCAL', 'ISCAN', 'ISCAS', 'ISCIL', 'ISCIN', 'ISCLA', 'ISC_', 'IVCD', 'LAFB' ,'LAO/LAE', 'LMI', 'LNGQT', 'LOWT' ,'LPFB' ,'LPR', 'LVH', 'LVOLT' ,'NDT' ,'NORM' ,'NST_' ,'NT_', 'PAC' ,'PACE', 'PMI', 'PRC(S)', 'PSVT' ,'PVC' ,'QWAVE' ,'RAO/RAE' ,'RVH' ,'SARRH', 'SBRAD' ,'SEHYP', 'SR', 'STACH', 'STD_', 'STE_' ,'SVARR', 'SVTAC' ,'TAB_' ,'TRIGU', 'VCLVH' ,'WPW']
+{'1AVB': 80, '2AVB': 1, '3AVB': 2, 'ABQRS': 322, 'AFIB': 152, 'AFLT': 7, 'ALMI': 29, 'AMI': 35, 'ANEUR': 10, 'ASMI': 236, 'BIGU': 8, 'CLBBB': 54, 'CRBBB': 54, 'DIG': 18, 'EL': 9, 'HVOLT': 6, 'ILBBB': 8, 'ILMI': 48, 'IMI': 268, 'INJAL': 14, 'INJAS': 22, 'INJIL': 2, 'INJIN': 2, 'INJLA': 2, 'INVT': 29, 'IPLMI': 5, 'IPMI': 3, 'IRBBB': 112, 'ISCAL': 66, 'ISCAN': 4, 'ISCAS': 17, 'ISCIL': 18, 'ISCIN': 22, 'ISCLA': 14, 'ISC_': 128, 'IVCD': 79, 'LAFB': 163, 'LAO/LAE': 42, 'LMI': 20, 'LNGQT': 11, 'LOWT': 44, 'LPFB': 18, 'LPR': 34, 'LVH': 214, 'LVOLT': 18, 'NDT': 183, 'NORM': 964, 'NST_': 77, 'NT_': 42, 'PAC': 40, 'PACE': 29, 'PMI': 2, 'PRC(S)': 1, 'PSVT': 2, 'PVC': 115, 'QWAVE': 55, 'RAO/RAE': 10, 'RVH': 12, 'SARRH': 77, 'SBRAD': 64, 'SEHYP': 3, 'SR': 1678, 'STACH': 82, 'STD_': 101, 'STE_': 3, 'SVARR': 14, 'SVTAC': 3, 'TAB_': 3, 'TRIGU': 2, 'VCLVH': 87, 'WPW': 8}
+
+CPSC：{"NORM":109,"AF":118,"IAVB":67,"LBBB":33,"RBBB":186,"PAC":57,"PVC":76,"STD":80,"STE":18}
+
+
+

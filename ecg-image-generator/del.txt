@@ -1,0 +1,572 @@
+75:
+/root/miniconda3/bin/python3.10 /root/autodl-tmp/ECGDistill/finetune_ECG.py
+当前时间戳为：1768484143
+Training: 100%|█████████████████████████████████| 34/34 [00:07<00:00,  4.26it/s]
+********
+epoch: 0     time: 8
+signal_train_loss: tensor(0.3841, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1636, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 0 step 34, train: 0.6018, val: 0.6532
+Epoch 0 step 34, train: 0.6578, val: 0.8937
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  5.10it/s]
+********
+epoch: 1     time: 20
+signal_train_loss: tensor(0.2486, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.0337, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 1 step 68, train: 0.6928, val: 0.7610
+Epoch 1 step 68, train: 0.9129, val: 0.9285
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.88it/s]
+********
+epoch: 2     time: 29
+signal_train_loss: tensor(0.2325, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.9860, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 2 step 102, train: 0.7416, val: 0.7636
+Epoch 2 step 102, train: 0.9516, val: 0.9321
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  5.01it/s]
+********
+epoch: 3     time: 39
+signal_train_loss: tensor(0.2206, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.9243, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 3 step 136, train: 0.7866, val: 0.8043
+Epoch 3 step 136, train: 0.9623, val: 0.9351
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  5.04it/s]
+********
+epoch: 4     time: 48
+signal_train_loss: tensor(0.2065, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.8812, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 4 step 170, train: 0.8168, val: 0.8294
+Epoch 4 step 170, train: 0.9700, val: 0.9367
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.95it/s]
+********
+epoch: 5     time: 57
+signal_train_loss: tensor(0.1900, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.7930, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 5 step 204, train: 0.8572, val: 0.7932
+Epoch 5 step 204, train: 0.9724, val: 0.9478
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  5.13it/s]
+********
+epoch: 6     time: 69
+signal_train_loss: tensor(0.1770, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.7537, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 6 step 238, train: 0.8742, val: 0.8701
+Epoch 6 step 238, train: 0.9711, val: 0.9448
+Training: 100%|█████████████████████████████████| 34/34 [00:07<00:00,  4.61it/s]
+********
+epoch: 7     time: 79
+signal_train_loss: tensor(0.1663, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.6868, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 7 step 272, train: 0.8930, val: 0.8416
+Epoch 7 step 272, train: 0.9796, val: 0.9471
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.87it/s]
+********
+epoch: 8     time: 88
+signal_train_loss: tensor(0.1546, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.6634, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 8 step 306, train: 0.9028, val: 0.8376
+Epoch 8 step 306, train: 0.9825, val: 0.9464
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.96it/s]
+********
+epoch: 9     time: 98
+signal_train_loss: tensor(0.1486, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.6076, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 9 step 340, train: 0.9167, val: 0.8741
+Epoch 9 step 340, train: 0.9847, val: 0.9474
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.92it/s]
+********
+epoch: 10     time: 107
+signal_train_loss: tensor(0.1387, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.5805, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 10 step 374, train: 0.9307, val: 0.8239
+Epoch 10 step 374, train: 0.9873, val: 0.9473
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.95it/s]
+********
+epoch: 11     time: 119
+signal_train_loss: tensor(0.1377, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.5754, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 11 step 408, train: 0.9310, val: 0.8715
+Epoch 11 step 408, train: 0.9879, val: 0.9491
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.94it/s]
+********
+epoch: 12     time: 129
+signal_train_loss: tensor(0.1282, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.4895, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 12 step 442, train: 0.9462, val: 0.8695
+Epoch 12 step 442, train: 0.9902, val: 0.9507
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  5.01it/s]
+********
+epoch: 13     time: 138
+signal_train_loss: tensor(0.1195, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.5238, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 13 step 476, train: 0.9531, val: 0.8825
+Epoch 13 step 476, train: 0.9922, val: 0.9498
+Training: 100%|█████████████████████████████████| 34/34 [00:07<00:00,  4.81it/s]
+********
+epoch: 14     time: 147
+signal_train_loss: tensor(0.1202, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.4839, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 14 step 510, train: 0.9614, val: 0.8891
+Epoch 14 step 510, train: 0.9927, val: 0.9503
+Training: 100%|█████████████████████████████████| 34/34 [00:07<00:00,  4.71it/s]
+********
+epoch: 15     time: 157
+signal_train_loss: tensor(0.1117, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.4357, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 15 step 544, train: 0.9711, val: 0.8805
+Epoch 15 step 544, train: 0.9938, val: 0.9517
+Training:  15%|█████                             | 5/34 [00:02<00:11,  2.43it/s]
+Traceback (most recent call last):
+  File "/root/autodl-tmp/ECGDistill/finetune_ECG.py", line 108, in <module>
+    total_loss.backward()
+  File "/root/miniconda3/lib/python3.10/site-packages/torch/_tensor.py", line 492, in backward
+    torch.autograd.backward(
+  File "/root/miniconda3/lib/python3.10/site-packages/torch/autograd/__init__.py", line 251, in backward
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt
+
+Process finished with exit code 130
+
+60:
+/root/miniconda3/bin/python3.10 /root/autodl-tmp/ECGDistill/finetune_ECG.py
+当前时间戳为：1768482810
+Training: 100%|█████████████████████████████████| 34/34 [00:07<00:00,  4.32it/s]
+********
+epoch: 0     time: 8
+signal_train_loss: tensor(0.3680, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1590, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 0 step 34, train: 0.5726, val: 0.6481
+Epoch 0 step 34, train: 0.6661, val: 0.8912
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  5.12it/s]
+********
+epoch: 1     time: 20
+signal_train_loss: tensor(0.2490, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.0264, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 1 step 68, train: 0.6896, val: 0.7538
+Epoch 1 step 68, train: 0.9222, val: 0.9369
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.92it/s]
+********
+epoch: 2     time: 29
+signal_train_loss: tensor(0.2322, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.9908, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 2 step 102, train: 0.7299, val: 0.7686
+Epoch 2 step 102, train: 0.9537, val: 0.9392
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.94it/s]
+********
+epoch: 3     time: 38
+signal_train_loss: tensor(0.2180, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.9252, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 3 step 136, train: 0.7948, val: 0.6882
+Epoch 3 step 136, train: 0.9569, val: 0.9437
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.98it/s]
+********
+epoch: 4     time: 47
+signal_train_loss: tensor(0.2047, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.8549, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 4 step 170, train: 0.8099, val: 0.7958
+Epoch 4 step 170, train: 0.9682, val: 0.9430
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  5.06it/s]
+********
+epoch: 5     time: 57
+signal_train_loss: tensor(0.1893, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.7880, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 5 step 204, train: 0.8508, val: 0.8247
+Epoch 5 step 204, train: 0.9708, val: 0.9479
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.99it/s]
+********
+epoch: 6     time: 68
+signal_train_loss: tensor(0.1737, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.6942, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 6 step 238, train: 0.8852, val: 0.8599
+Epoch 6 step 238, train: 0.9785, val: 0.9485
+Training: 100%|█████████████████████████████████| 34/34 [00:07<00:00,  4.73it/s]
+********
+epoch: 7     time: 78
+signal_train_loss: tensor(0.1612, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.6933, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 7 step 272, train: 0.8935, val: 0.8161
+Epoch 7 step 272, train: 0.9788, val: 0.9515
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.89it/s]
+********
+epoch: 8     time: 87
+signal_train_loss: tensor(0.1601, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.6783, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 8 step 306, train: 0.9002, val: 0.8076
+Epoch 8 step 306, train: 0.9777, val: 0.9474
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.94it/s]
+********
+epoch: 9     time: 97
+signal_train_loss: tensor(0.1494, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.5736, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 9 step 340, train: 0.9225, val: 0.8688
+Epoch 9 step 340, train: 0.9840, val: 0.9525
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.98it/s]
+********
+epoch: 10     time: 106
+signal_train_loss: tensor(0.1373, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.5591, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 10 step 374, train: 0.9325, val: 0.8126
+Epoch 10 step 374, train: 0.9867, val: 0.9537
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.88it/s]
+********
+epoch: 11     time: 118
+signal_train_loss: tensor(0.1326, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.5523, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 11 step 408, train: 0.9404, val: 0.8187
+Epoch 11 step 408, train: 0.9885, val: 0.9547
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  5.03it/s]
+********
+epoch: 12     time: 128
+signal_train_loss: tensor(0.1275, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.5180, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 12 step 442, train: 0.9497, val: 0.7846
+Epoch 12 step 442, train: 0.9890, val: 0.9547
+Training: 100%|█████████████████████████████████| 34/34 [00:07<00:00,  4.80it/s]
+********
+epoch: 13     time: 137
+signal_train_loss: tensor(0.1218, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.4874, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 13 step 476, train: 0.9625, val: 0.8800
+Epoch 13 step 476, train: 0.9904, val: 0.9527
+Training: 100%|█████████████████████████████████| 34/34 [00:06<00:00,  4.86it/s]
+********
+epoch: 14     time: 146
+signal_train_loss: tensor(0.1176, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.4689, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 14 step 510, train: 0.9641, val: 0.8907
+Epoch 14 step 510, train: 0.9924, val: 0.9576
+Training:  91%|██████████████████████████████   | 31/34 [00:06<00:00,  4.74it/s]
+Traceback (most recent call last):
+  File "/root/autodl-tmp/ECGDistill/finetune_ECG.py", line 108, in <module>
+    total_loss.backward()
+  File "/root/miniconda3/lib/python3.10/site-packages/torch/_tensor.py", line 492, in backward
+    torch.autograd.backward(
+  File "/root/miniconda3/lib/python3.10/site-packages/torch/autograd/__init__.py", line 251, in backward
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt
+
+Process finished with exit code 130
+
+20_a_60ppi:
+/root/miniconda3/bin/python3.10 /root/autodl-tmp/ECGDistill/finetune_ECG.py
+当前时间戳为：1768482999
+Training: 100%|█████████████████████████████████| 36/36 [00:08<00:00,  4.01it/s]
+********
+epoch: 0     time: 9
+signal_train_loss: tensor(0.3510, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.2099, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 0 step 36, train: 0.4951, val: 0.5041
+Epoch 0 step 36, train: 0.6775, val: 0.8535
+Training: 100%|█████████████████████████████████| 36/36 [00:08<00:00,  4.37it/s]
+********
+epoch: 1     time: 23
+signal_train_loss: tensor(0.2696, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1355, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 1 step 72, train: 0.4788, val: 0.4966
+Epoch 1 step 72, train: 0.9152, val: 0.9044
+Training: 100%|█████████████████████████████████| 36/36 [00:08<00:00,  4.32it/s]
+********
+epoch: 2     time: 35
+signal_train_loss: tensor(0.2643, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1324, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 2 step 108, train: 0.5138, val: 0.4839
+Epoch 2 step 108, train: 0.9523, val: 0.9173
+Training: 100%|█████████████████████████████████| 36/36 [00:08<00:00,  4.24it/s]
+********
+epoch: 3     time: 46
+signal_train_loss: tensor(0.2567, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1329, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 3 step 144, train: 0.5041, val: 0.5011
+Epoch 3 step 144, train: 0.9656, val: 0.9215
+Training: 100%|█████████████████████████████████| 36/36 [00:08<00:00,  4.21it/s]
+********
+epoch: 4     time: 57
+signal_train_loss: tensor(0.2579, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1496, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 4 step 180, train: 0.4836, val: 0.4708
+Epoch 4 step 180, train: 0.9544, val: 0.9267
+Epoch 00005: reducing learning rate of group 0 to 5.0000e-06.
+Epoch 00005: reducing learning rate of group 1 to 1.0000e-04.
+Epoch 00005: reducing learning rate of group 2 to 1.0000e-04.
+Training: 100%|█████████████████████████████████| 36/36 [00:08<00:00,  4.45it/s]
+********
+epoch: 5     time: 68
+signal_train_loss: tensor(0.2516, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1066, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 5 step 216, train: 0.5165, val: 0.4565
+Epoch 5 step 216, train: 0.9844, val: 0.9286
+Training: 100%|█████████████████████████████████| 36/36 [00:08<00:00,  4.37it/s]
+********
+epoch: 6     time: 82
+signal_train_loss: tensor(0.2513, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1084, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 6 step 252, train: 0.5313, val: 0.4740
+Epoch 6 step 252, train: 0.9867, val: 0.9292
+Training: 100%|█████████████████████████████████| 36/36 [00:07<00:00,  4.53it/s]
+********
+epoch: 7     time: 93
+signal_train_loss: tensor(0.2517, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1130, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 7 step 288, train: 0.5322, val: 0.4641
+Epoch 7 step 288, train: 0.9878, val: 0.9295
+Training: 100%|█████████████████████████████████| 36/36 [00:08<00:00,  4.19it/s]
+********
+epoch: 8     time: 104
+signal_train_loss: tensor(0.2525, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1136, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 8 step 324, train: 0.5221, val: 0.4726
+Epoch 8 step 324, train: 0.9882, val: 0.9293
+Epoch 00009: reducing learning rate of group 0 to 1.0000e-06.
+Epoch 00009: reducing learning rate of group 1 to 1.0000e-05.
+Epoch 00009: reducing learning rate of group 2 to 1.0000e-05.
+Training: 100%|█████████████████████████████████| 36/36 [00:08<00:00,  4.44it/s]
+********
+epoch: 9     time: 115
+signal_train_loss: tensor(0.2504, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1045, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 9 step 360, train: 0.5526, val: 0.4663
+Epoch 9 step 360, train: 0.9891, val: 0.9294
+Training:  42%|█████████████▊                   | 15/36 [00:03<00:05,  3.77it/s]
+Traceback (most recent call last):
+  File "/root/autodl-tmp/ECGDistill/finetune_ECG.py", line 100, in <module>
+    for batch in tqdm(trainloader, desc='Training'):
+  File "/root/miniconda3/lib/python3.10/site-packages/tqdm/std.py", line 1195, in __iter__
+    for obj in iterable:
+  File "/root/miniconda3/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 630, in __next__
+    data = self._next_data()
+  File "/root/miniconda3/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 1328, in _next_data
+    idx, data = self._get_data()
+  File "/root/miniconda3/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 1294, in _get_data
+    success, data = self._try_get_data()
+  File "/root/miniconda3/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 1132, in _try_get_data
+    data = self._data_queue.get(timeout=timeout)
+  File "/root/miniconda3/lib/python3.10/multiprocessing/queues.py", line 113, in get
+    if not self._poll(timeout):
+  File "/root/miniconda3/lib/python3.10/multiprocessing/connection.py", line 262, in poll
+    return self._poll(timeout)
+  File "/root/miniconda3/lib/python3.10/multiprocessing/connection.py", line 429, in _poll
+    r = wait([self], timeout)
+  File "/root/miniconda3/lib/python3.10/multiprocessing/connection.py", line 936, in wait
+    ready = selector.select(timeout)
+  File "/root/miniconda3/lib/python3.10/selectors.py", line 416, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt
+
+Process finished with exit code 130
+
+
+20_w_60:
+/root/miniconda3/bin/python3.10 /root/autodl-tmp/ECGDistill/finetune_ECG.py
+当前时间戳为：1768483172
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.43it/s]
+********
+epoch: 0     time: 8
+signal_train_loss: tensor(0.3775, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.2999, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 0 step 35, train: 0.4998, val: 0.4886
+Epoch 0 step 35, train: 0.6565, val: 0.8881
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.93it/s]
+********
+epoch: 1     time: 20
+signal_train_loss: tensor(0.2701, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1481, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 1 step 70, train: 0.5210, val: 0.5624
+Epoch 1 step 70, train: 0.9229, val: 0.9287
+Training: 100%|█████████████████████████████████| 35/35 [00:06<00:00,  5.03it/s]
+********
+epoch: 2     time: 30
+signal_train_loss: tensor(0.2649, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1464, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 2 step 105, train: 0.5325, val: 0.4591
+Epoch 2 step 105, train: 0.9539, val: 0.9372
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.81it/s]
+********
+epoch: 3     time: 40
+signal_train_loss: tensor(0.2573, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1268, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 3 step 140, train: 0.5593, val: 0.5435
+Epoch 3 step 140, train: 0.9628, val: 0.9302
+Training: 100%|█████████████████████████████████| 35/35 [00:06<00:00,  5.00it/s]
+********
+epoch: 4     time: 49
+signal_train_loss: tensor(0.2504, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.1088, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 4 step 175, train: 0.6055, val: 0.5854
+Epoch 4 step 175, train: 0.9681, val: 0.9325
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.89it/s]
+********
+epoch: 5     time: 59
+signal_train_loss: tensor(0.2424, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.0592, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 5 step 210, train: 0.6418, val: 0.6416
+Epoch 5 step 210, train: 0.9748, val: 0.9295
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.83it/s]
+********
+epoch: 6     time: 71
+signal_train_loss: tensor(0.2321, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(1.0486, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 6 step 245, train: 0.6873, val: 0.6009
+Epoch 6 step 245, train: 0.9768, val: 0.9388
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.91it/s]
+********
+epoch: 7     time: 81
+signal_train_loss: tensor(0.2213, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.9873, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 7 step 280, train: 0.7311, val: 0.7052
+Epoch 7 step 280, train: 0.9761, val: 0.9327
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.85it/s]
+********
+epoch: 8     time: 90
+signal_train_loss: tensor(0.2154, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.9681, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 8 step 315, train: 0.7356, val: 0.5528
+Epoch 8 step 315, train: 0.9818, val: 0.9368
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.91it/s]
+********
+epoch: 9     time: 100
+signal_train_loss: tensor(0.2029, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.9395, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 9 step 350, train: 0.7619, val: 0.6007
+Epoch 9 step 350, train: 0.9824, val: 0.9327
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.98it/s]
+********
+epoch: 10     time: 110
+signal_train_loss: tensor(0.1996, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.8799, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 10 step 385, train: 0.7811, val: 0.7666
+Epoch 10 step 385, train: 0.9810, val: 0.9337
+Training: 100%|█████████████████████████████████| 35/35 [00:06<00:00,  5.23it/s]
+********
+epoch: 11     time: 122
+signal_train_loss: tensor(0.1882, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.8501, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 11 step 420, train: 0.8124, val: 0.7099
+Epoch 11 step 420, train: 0.9821, val: 0.9323
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.97it/s]
+********
+epoch: 12     time: 131
+signal_train_loss: tensor(0.1867, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.8299, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 12 step 455, train: 0.8145, val: 0.5287
+Epoch 12 step 455, train: 0.9852, val: 0.9372
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.92it/s]
+********
+epoch: 13     time: 141
+signal_train_loss: tensor(0.1780, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.7914, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 13 step 490, train: 0.8347, val: 0.7472
+Epoch 13 step 490, train: 0.9828, val: 0.9336
+Training: 100%|█████████████████████████████████| 35/35 [00:06<00:00,  5.20it/s]
+********
+epoch: 14     time: 150
+signal_train_loss: tensor(0.1677, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.7566, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 14 step 525, train: 0.8585, val: 0.7678
+Epoch 14 step 525, train: 0.9877, val: 0.9405
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.95it/s]
+********
+epoch: 15     time: 160
+signal_train_loss: tensor(0.1642, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.7470, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 15 step 560, train: 0.8653, val: 0.7895
+Epoch 15 step 560, train: 0.9867, val: 0.9374
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.97it/s]
+********
+epoch: 16     time: 172
+signal_train_loss: tensor(0.1588, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.7051, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 16 step 595, train: 0.8821, val: 0.8323
+Epoch 16 step 595, train: 0.9870, val: 0.9427
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.94it/s]
+********
+epoch: 17     time: 182
+signal_train_loss: tensor(0.1525, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.6944, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 17 step 630, train: 0.8875, val: 0.8047
+Epoch 17 step 630, train: 0.9894, val: 0.9432
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.95it/s]
+********
+epoch: 18     time: 191
+signal_train_loss: tensor(0.1481, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.6662, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 18 step 665, train: 0.8936, val: 0.8097
+Epoch 18 step 665, train: 0.9908, val: 0.9427
+Training: 100%|█████████████████████████████████| 35/35 [00:06<00:00,  5.08it/s]
+********
+epoch: 19     time: 201
+signal_train_loss: tensor(0.1407, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.6188, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 19 step 700, train: 0.9116, val: 0.8082
+Epoch 19 step 700, train: 0.9916, val: 0.9453
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.98it/s]
+********
+epoch: 20     time: 210
+signal_train_loss: tensor(0.1345, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.5971, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 20 step 735, train: 0.9229, val: 0.8434
+Epoch 20 step 735, train: 0.9915, val: 0.9462
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.79it/s]
+********
+epoch: 21     time: 224
+signal_train_loss: tensor(0.1312, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.6093, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 21 step 770, train: 0.9262, val: 0.8092
+Epoch 21 step 770, train: 0.9938, val: 0.9480
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.85it/s]
+********
+epoch: 22     time: 236
+signal_train_loss: tensor(0.1271, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.5650, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 22 step 805, train: 0.9385, val: 0.8513
+Epoch 22 step 805, train: 0.9936, val: 0.9479
+Training: 100%|█████████████████████████████████| 35/35 [00:06<00:00,  5.08it/s]
+********
+epoch: 23     time: 249
+signal_train_loss: tensor(0.1181, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.5058, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 23 step 840, train: 0.9467, val: 0.8385
+Epoch 23 step 840, train: 0.9937, val: 0.9479
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  5.00it/s]
+********
+epoch: 24     time: 262
+signal_train_loss: tensor(0.1139, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.4964, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 24 step 875, train: 0.9504, val: 0.8470
+Epoch 24 step 875, train: 0.9957, val: 0.9478
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  5.00it/s]
+********
+epoch: 25     time: 274
+signal_train_loss: tensor(0.1073, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.4538, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 25 step 910, train: 0.9592, val: 0.8587
+Epoch 25 step 910, train: 0.9955, val: 0.9509
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.90it/s]
+********
+epoch: 26     time: 287
+signal_train_loss: tensor(0.1017, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.4431, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 26 step 945, train: 0.9618, val: 0.8220
+Epoch 26 step 945, train: 0.9961, val: 0.9488
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.92it/s]
+********
+epoch: 27     time: 299
+signal_train_loss: tensor(0.0964, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.4152, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 27 step 980, train: 0.9758, val: 0.8590
+Epoch 27 step 980, train: 0.9973, val: 0.9503
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.91it/s]
+********
+epoch: 28     time: 312
+signal_train_loss: tensor(0.0916, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.4027, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 28 step 1015, train: 0.9727, val: 0.8475
+Epoch 28 step 1015, train: 0.9973, val: 0.9549
+Training: 100%|█████████████████████████████████| 35/35 [00:07<00:00,  4.83it/s]
+********
+epoch: 29     time: 325
+signal_train_loss: tensor(0.0890, device='cuda:0', grad_fn=<DivBackward0>)
+image_train_loss: tensor(0.3856, device='cuda:0', grad_fn=<DivBackward0>)
+Epoch 29 step 1050, train: 0.9781, val: 0.8658
+Epoch 29 step 1050, train: 0.9981, val: 0.9553
+当前时间戳为：1768483172
+Finish!
+
+Process finished with exit code 0
