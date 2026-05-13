@@ -12,7 +12,7 @@ Meanwhile, a Graph Retrieval-Augmented Generation (GraphRAG) module is construct
 
 This paper proposes a Channel Purification Guided Cross-Modal Knowledge Distillation Network (CPKDNet) for intelligent classification and diagnosis of ECG images. Figure 1 illustrates the overall architecture of the proposed CPKDNet. The model adopts a teacher-student dual-model convolutional neural network architecture, integrating channel attention mechanism and cross-modal knowledge distillation technology. Its core design is to transfer disease diagnosis knowledge from the ECG signal domain to the ECG image classification task, so as to resolve the cross-modal domain gap. Additionally, it alleviates training bias caused by imbalanced categories of medical ECG data and the imbalance between positive and negative samples in multi-label tasks. Specifically, the teacher model takes one-dimensional ECG signals as input, while the student model takes two-dimensional ECG images as input. Features extracted by both models are fed into a classification head composed of a channel purification attention module and fully connected layers to complete disease prediction.
 
-![img](D:/study_notebook/TyporaNoteBook/photo_typora/1778660192289-d8f4bc88-5998-4660-9eb8-a9cb30b552df-17786647745773.png)
+![img](./data/image/cpkd2.png)
 
 ## C. Multimodal Instruction Tuning and Inference
 
@@ -36,4 +36,4 @@ ECG analysis integrates three core modules to optimize the quality of ECG diagno
 
    Finally, the user query, ECG analysis results, knowledge graph outputs, and professional knowledge from vector retrieval are input into the large model to generate the final diagnostic report via Chain-of-Thought (CoT) reasoning. A subsequent review phase is conducted to audit the model outputs and verify that each diagnostic conclusion has credible supporting evidence.
 
-   ![image-20260513173653176](../../TyporaNoteBook/photo_typora/image-20260513173653176-17786682015111.png)
+   ![image-20260513173653176](./data/image/image-20260513173653176.png)
